@@ -84,6 +84,33 @@ default:
     @just --list
 ```
 
+Use just's [recipe groups](https://github.com/casey/just#groups) to keep the
+overview readable. Annotate applicable recipes directly before their definition
+with `[group('name')]`, using groups such as `lint`, `validate`, `test`, and
+`run` (add only groups that apply to the detected project). Keep `default`
+ungrouped. For example:
+
+```just
+[group('lint')]
+lint:
+    pnpm exec eslint .
+
+[group('validate')]
+typecheck:
+    pnpm exec tsc --noEmit
+
+[group('test')]
+test:
+    pnpm exec vitest run
+
+[group('run')]
+dev:
+    pnpm exec vite
+```
+
+Recipes may belong to more than one group when that makes the overview clearer.
+Do not add artificial groups or hide recipes solely to reduce the list.
+
 Derive the remaining recipes from what the project actually has — only include what
 applies, wired to the project's real commands: `setup`, `run`/`dev`, `test`, `lint`,
 `fmt` (+ `fmt-check`), `typecheck`, `build`, `check` (composite:

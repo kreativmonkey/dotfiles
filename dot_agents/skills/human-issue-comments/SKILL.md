@@ -39,6 +39,8 @@ Draft comments that sound like a competent maintainer or teammate: clear, specif
    - Remove inflated wording: "comprehensive", "robust", "seamless", "leverage", "ensure" when plain words work.
    - Remove redundant reassurance: "This should now work as expected" if the test/result already says that.
    - Prefer exact verbs: "fixed", "renamed", "split", "left unchanged", "needs".
+   - Remove reader instructions wrapped around a fact: "Restrisiko, das man kennen muss:", "wichtig zu wissen", "man sollte beachten", "note that", "keep in mind", "it is worth noting". Name the thing and stop. "Restrisiko:" already tells the reader it matters; whether they memorize it is their call.
+   - Remove dashes used as punctuation: em dash, en dash, and " - ". Use a comma, a colon, parentheses, or a second sentence. Number ranges get "bis"/"to", not "10-20". Hyphens inside compound words ("Lease-Holder", "real-ip-header") and bullet markers stay.
 
 ## Tone Rules
 
@@ -49,6 +51,8 @@ Draft comments that sound like a competent maintainer or teammate: clear, specif
 - Do not invent certainty, test results, root causes, or consensus.
 - Do not over-apologize. Say what changed or what is needed.
 - Do not decorate with emojis unless the project already uses them.
+- Point at risks and caveats, do not lecture about them. A label plus the fact carries the hint on its own.
+- Write without dashes as punctuation. They are one of the loudest AI tells and every one of them can be a comma, a colon, or a full stop.
 
 ## Useful Shapes
 

@@ -132,12 +132,15 @@ setup:
     pnpm install --frozen-lockfile
 
 # start the dev server
+[group('run')]
 dev:
     pnpm exec vite
 
+[group('test')]
 test:
     pnpm exec vitest run
 
+[group('lint')]
 lint:
     pnpm exec eslint .
 
@@ -147,6 +150,7 @@ fmt:
 fmt-check:
     pnpm exec prettier --check .
 
+[group('validate')]
 typecheck:
     pnpm exec tsc --noEmit
 
