@@ -18,7 +18,8 @@ Skills, Docs und Memories und werden bei Bedarf geladen.
 
 ## Memory
 Dateibasiertes Gedächtnis, von allen Tools geteilt: global `~/.agents/memory/`,
-pro Projekt `<projekt>/.agents/memory/` (git-excluded, nicht committen).
+pro Projekt `<projekt>/.agents/memory/` (git-excluded, ausser ein Projekt 
+committet sein Memory bewusst (z. B. pdoc)).
 
 - **Zu Arbeitsbeginn** den Index `MEMORY.md` im jeweiligen Memory-Verzeichnis
   prüfen und passende Memories lesen (global bei Themen wie Home Assistant,
